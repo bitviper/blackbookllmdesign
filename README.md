@@ -1,5 +1,8 @@
 # The Black Book of LLM Design: Codebase & Exercises
 
+> **This project has moved.** For the latest code, corrections and reader discussions, visit
+> [timothyageorge/blackbookllmdesign](https://github.com/timothyageorge/blackbookllmdesign).
+
 This directory contains the companion exercise scripts and core model architectures for **"The Black Book of LLM Design: Create and Run Modern Local LLMs: From Latent Attention and Fine-Grained MoE to GRPO Reasoning"** by Timothy A. George.
 
 > **Important Prerequisite — Building `spark_auditor_adv.py` from the Book:**  
