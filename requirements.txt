@@ -1,0 +1,43 @@
+# ==============================================================================
+# The Black Book of LLM Design: Code & Chapter Exercise Requirements
+# ==============================================================================
+#
+# Quickstart Environment Setup:
+#   source ~/jax_env/bin/activate
+#   pip install -r requirements.txt
+#
+# GPU / CUDA Acceleration for JAX:
+#   pip install -U "jax[cuda12]<=0.6.2"
+# ==============================================================================
+
+# 1. Core Deep Learning & Tensor Operations (Chapters 1–20)
+jax>=0.4.30,<=0.6.2
+jaxlib>=0.4.30,<=0.6.2
+optax>=0.2.0,<=0.2.8       # Strictly used for loss calculations per AGENTS.md rule
+numpy>=1.24.0,<=2.3.0      # Tensor manipulations and .npz checkpoint management
+scipy>=1.11.0,<=1.15.3
+
+# 2. Tokenization & NLP Preprocessing (Chapters 1, 3, 4, 7, 15, Appendix G)
+sentencepiece>=0.2.0,<=0.2.2  # TinyStories BPE tokenizer trainer and runtime
+tokenizers>=0.19.0,<=0.23.1   # HuggingFace fast tokenizers
+
+# 3. Telemetry, Auditing & Universal Plotting (All Chapters, plotter.py)
+matplotlib>=3.8.0,<=3.10.9   # Required for plotter.py, loss curves & confusion matrices
+# seaborn>=0.13.0              # Optional (used in archived Iterations/ plot scripts)
+dearpygui>=2.0.0,<=2.3.1     # Realtime interactive GPU training dashboard (spark_dashboard.py)
+graphviz>=0.20.0,<=0.21.0    # Optional SwiGLU & Attention DAG visualization
+
+# 4. Computer Vision & Multimodal Autoencoders (Chapter 14)
+opencv-python-headless>=4.8.0,<=5.0.0.93  # ViT patch processing & CartoonSet transformations
+pillow>=10.0.0,<=12.3.0                   # Image I/O and array representations
+pandas>=2.0.0,<=2.3.3                     # CartoonSet attribute indexing & dataset manifests
+
+# 5. RF Telemetry & Continuous Signal Processing (Chapter 10)
+librosa>=0.10.0,<=0.11.0     # Optional WAV resampling & Griffin-Lim fallback (--input_wav)
+soundfile>=0.12.0,<=0.14.0   # WAV telemetry read/write
+
+# 6. Datasets & Web Data Ingestion (Chapter 9)
+huggingface-hub>=0.23.0,<=1.28.0  # Optional dataset fetcher (chapter_09_fetch_ufo_data.py)
+requests>=2.31.0,<=2.34.2
+tqdm>=4.66.0,<=4.69.1
+

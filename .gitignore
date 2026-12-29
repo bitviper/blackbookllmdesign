@@ -1,0 +1,62 @@
+# === Book-only gated utility module & private agent logs - NEVER commit ===
+spark_auditor_adv.py
+.agents/
+SESSION_HANDOFF.md
+engineering_nuances.md
+
+# === Heavy data / checkpoint / archive directories - never commit ===
+training_data/
+checkpoints/
+frozen_checkpoints/
+cartoonset*/
+unabridged-BDB-Hebrew-lexicon*
+ufo_training_data.txt
+*.npz
+*.tgz
+*.tar.gz
+*.png
+*.tsv
+
+# === Keep README.md tracked while excluding other internal markdown ===
+*.md
+!README.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Serialized model artifacts
+*.pkl
+*.pkl.opt
+*.ckpt
+*.safetensors
+
+# Sentencepiece models (generated binaries)
+sp_tinystories_*
+sp_tiny_mla.*
+sp_*.model
+sp_*.vocab
+
+# Windows Zone.Identifier streams
+*:Zone.Identifier
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Website and errata: keep these even though *.png and *.md are ignored above
+!docs/assets/*.png
+!ERRATA.md
